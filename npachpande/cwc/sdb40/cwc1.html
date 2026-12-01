@@ -7,14 +7,15 @@
 	function initEmbeddedMessaging() {
 		try {
 			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
-      embeddedservice_bootstrap.settings.devMode = true;
+      		embeddedservice_bootstrap.settings.devMode = true;
 
 			embeddedservice_bootstrap.init(
 				'00DoB000000ljzO',
 				'CWC_2',
 				'https://orgfarm-20bf165a71.test2.my.pc-rnd.site.com/ESWCWC21767637764487',
 				{
-					scrt2URL: 'https://orgfarm-20bf165a71.test2.my.pc-rnd.salesforce-scrt.com'
+					scrt2URL: 'https://orgfarm-20bf165a71.test2.my.pc-rnd.salesforce-scrt.com',
+					resourceName: 'SnippetSettingsFile'
 				}
 			);
 		} catch (err) {
